@@ -10,4 +10,4 @@ Open http://localhost:3000
 ## Deploy
 Push to a public GitHub repo, import it at vercel.com/new, then add the live link here.
 
-Live URL: _add after deploying_
+Live URL:(https://productpages-psi.vercel.app)
