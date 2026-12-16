@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+body { background: #f8faff; color: #0a2148; }
+button, a, label { cursor: pointer; }
+
+/* Two range inputs stacked on one track */
+.range {
+     position: absolute; 
+     inset: 0; 
+     width: 100%; 
+     appearance: none; 
+     background: none; 
+     pointer-events: none;
+    }
+.range::-webkit-slider-thumb {
+     appearance: none; 
+     width: 16px; 
+     height: 16px; 
+     border-radius: 50%; 
+     background: white; 
+     border: 1px solid #0758a8; 
+     pointer-events: auto; 
+     cursor: pointer;
+    }
+.range::-moz-range-thumb { 
+    width: 16px; 
+    height: 16px; 
+    border-radius: 50%; 
+    background: white; 
+    border: 1px solid #0758a8; 
+    pointer-events: auto; 
+    cursor: pointer; 
+}
